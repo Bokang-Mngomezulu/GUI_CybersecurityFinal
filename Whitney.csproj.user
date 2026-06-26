@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="activityLog.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="chatwindow.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Dialog.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="miniGame.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="questions.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="taskManager.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="taskViewer.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
